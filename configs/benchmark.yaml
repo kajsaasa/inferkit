@@ -1,0 +1,25 @@
+# InferKit — Benchmark Configuration
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+
+gpu:
+  devices: null
+  memory_fraction: 0.9
+  precision: "bf16"
+
+batching:
+  enabled: true
+  max_batch_size: 64
+  batch_timeout_ms: 20
+  queue_size: 5000
+
+auth:
+  enabled: false          # disabled for benchmarking
+
+metrics:
+  enabled: true
+
+logging:
+  level: "WARNING"
